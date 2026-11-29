@@ -6093,5 +6093,27 @@
   "sources": [
    "https://github.com/bmorphism/manifold-mcp-server"
   ]
+ },
+ {
+  "name": "Hyperodds",
+  "url": "https://usehyperodds.com",
+  "category": "Terminals & Aggregators",
+  "description": "Trading console for Hyperliquid HIP-4 outcome markets from every deployer, with fair lines from options, Polymarket and Kalshi, and the price after fees before you sign.",
+  "venues": [
+   "Hyperliquid"
+  ],
+  "executes_trades": true,
+  "pricing": "Free; 0.10% builder fee on sells",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site and console loaded 2026-11-29; pricing page lists the builder fee; MCP package 0.2.7 released 2026-11-27.",
+  "last_verified": "2026-11-29",
+  "sources": [
+   "https://usehyperodds.com",
+   "https://usehyperodds.com/pricing",
+   "https://www.npmjs.com/package/@hyperodds/mcp"
+  ]
  }
 ]

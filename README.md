@@ -4,13 +4,13 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**289 tools. 233 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
 ## Contents
 
-- [Terminals & Aggregators](#terminals--aggregators) (30)
+- [Terminals & Aggregators](#terminals--aggregators) (31)
 - [Trading Bots & Chat Trading](#trading-bots--chat-trading) (25)
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
@@ -43,6 +43,7 @@ A prediction market terminal is a trading interface that replaces a venue's basi
 | [fintool](https://github.com/second-state/fintool) | Rust CLI binaries for agentic trading on Hyperliquid, Binance, Coinbase, OKX and Polymarket, plus a shared tool for quotes, news and SEC filings. Includes market search and backtesting commands. | Polymarket, Hyperliquid, Binance, Coinbase, OKX | Yes | Free | Live · 2026-08-27 |
 | [future fun](https://www.future.fun/) | Prediction market terminal with AI forecast signals from Bittensor and Allora, wallet and trader intelligence, and in-app trade execution, tied to the $AION token. | Polymarket, Kalshi | Yes | Not published | Live · 2026-08-27 |
 | [humanplane/terminal](https://github.com/humanplane/terminal) | Self-hosted Polymarket trading client with live order books, trader leaderboards and self-custodial market and limit orders signed in MetaMask. Rust proxy plus SolidJS front end. | Polymarket | Yes | Free | Live · 2026-08-27 |
+| [Hyperodds](https://usehyperodds.com) | Trading console for Hyperliquid HIP-4 outcome markets from every deployer, with fair lines from options, Polymarket and Kalshi, and the price after fees before you sign. | Hyperliquid | Yes | Free; 0.10% builder fee on sells | Live · 2026-11-29 |
 | [Kalshi Pro](https://pro.kalshi.com) | Kalshi's desktop terminal for prediction markets and crypto perpetuals: multi-market canvas layouts, a screener across about 2,000 markets, TradingView charts, live trade feed and resting orders. | Kalshi | Yes | Free | Beta · 2026-08-27 |
 | [Matchr](https://www.matchr.xyz/) | Cross-platform market aggregator that matches equivalent events across venues, shows the best price, and routes execution gaslessly through Safe smart wallets, currently via Polymarket. | Polymarket, Kalshi, Manifold, Metaculus, PredictIt | Yes | Not published | Live · 2026-08-27 |
 | [Neuberg](https://github.com/KoNananachan/Neuberg) | Source-available financial terminal with 516 drag-and-drop panels covering equities, crypto and macro data, with trading via Alpaca, Hyperliquid perpetuals and Polymarket prediction markets. | Polymarket, Hyperliquid, Alpaca | Yes | Free for non-commercial use; commercial license from Bauhinia AI | Live · 2026-08-27 |
