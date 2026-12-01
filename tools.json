@@ -6093,5 +6093,29 @@
   "sources": [
    "https://github.com/bmorphism/manifold-mcp-server"
   ]
+ },
+ {
+  "name": "PMData",
+  "url": "https://pmdata.dev",
+  "category": "Data & APIs",
+  "description": "Colocated raw WebSocket L2 order books, trades and on-chain fills for Polymarket (since 2026-03-15), Polymarket US, Predict.fun and Chainlink. Free tier and $49/mo Plus.",
+  "venues": [
+   "Polymarket",
+   "Polymarket US",
+   "Predict.fun"
+  ],
+  "executes_trades": false,
+  "pricing": "Free tier (no card); Plus $49/mo per venue; Enterprise on request",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site, API reference and pricing page loaded 2026-12-02; Polymarket docs list coverage from 2026-03-15.",
+  "last_verified": "2026-12-02",
+  "sources": [
+   "https://pmdata.dev",
+   "https://pmdata.dev/pricing",
+   "https://pmdata.dev/docs/historical-data-details/polymarket"
+  ]
  }
 ]

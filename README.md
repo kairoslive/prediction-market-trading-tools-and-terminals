@@ -1,10 +1,10 @@
 # Best Tools to Trade Prediction Markets (2026): Verified Directory
 
-Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
+Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 59 APIs and SDKs are each in their own section. Everything was re-checked on 2026-12-02.
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**289 tools. 233 live or in beta. 8 shut down or expired. Last full verification: 2026-12-02.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -17,7 +17,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
 - [Alerts](#alerts) (11)
 - [AI Agents & Research](#ai-agents--research) (49)
-- [Data & APIs](#data--apis) (58)
+- [Data & APIs](#data--apis) (59)
 - [Dashboards](#dashboards) (12)
 - [Infrastructure & DeFi](#infrastructure--defi) (23)
 - [Parlays & Leverage](#parlays--leverage) (5)
@@ -272,6 +272,7 @@ The best prediction market APIs in 2026 fall into two groups: official venue API
 | [Novig API](https://docs.novig.com/) | Novig's developer API for its CFTC-regulated sports exchange with OAuth 2.0, REST order and position endpoints, WebSocket order book feeds, GraphQL and an OpenAPI 3.1 spec. | Novig | Yes | Not published | Live · 2026-08-27 |
 | [Oddpool](https://oddpool.com) | Normalized API for real-time and historical prediction market data across Kalshi, Polymarket and other venues, aimed at market makers, prop firms and funds. Does not route orders. | Kalshi, Polymarket | No | Free 1,000 requests/mo; Pro $30/mo; Premium $100/mo; institutional on request | Live · 2026-08-27 |
 | [Opinion Open API](https://docs.opinion.trade/developer-guide/opinion-open-api/overview) | Opinion Labs' HTTP API at openapi.opinion.trade for BNB Chain markets, prices, order books and history, with one API key shared by WebSocket and CLOB SDKs. | Opinion | Yes | Free; public 5 req/s, keyed 15 req/s | Live · 2026-08-27 |
+| [PMData](https://pmdata.dev) | Colocated raw WebSocket L2 order books, trades and on-chain fills for Polymarket (since 2026-03-15), Polymarket US, Predict.fun and Chainlink. Free tier and $49/mo Plus. | Polymarket, Polymarket US, Predict.fun | No | Free tier (no card); Plus $49/mo per venue; Enterprise on request | Live · 2026-12-02 |
 | [PMXT](https://github.com/pmxt-dev/pmxt) | MIT licensed library modeled on CCXT that gives one interface for market data and order placement across 14+ prediction market venues, with hosted or self-hosted signing. | Polymarket, Polymarket US, Kalshi, Limitless, Opinion, Probable, Baozi, Myriad, Metaculus, Smarkets, Hyperliquid, Gemini Titan, SuiBets, Rain, Hunch | Yes | Free (MIT); hosted trading keys not priced | Live · 2026-08-27 |
 | [poly_data](https://github.com/warproxxx/poly_data) | Python pipeline that streams Polymarket CTF Exchange V2 order events from Polygon via Envio HyperSync, joins CLOB market metadata and writes trades to CSV. | Polymarket | No | Free (GPL-3.0) | Live · 2026-08-27 |
 | [polyfill-rs](https://github.com/floor-licker/polyfill-rs) | Rust crate for Polymarket CLOB and WebSocket access built for low latency, with allocation-tested order book paths and a V2-native 0.4.x line for authenticated trading. | Polymarket | Yes | Free (MIT or Apache-2.0) | Live · 2026-08-27 |
@@ -428,7 +429,7 @@ Kept for the record so nobody routes money through a dead tool. Each row states 
 
 **Do these tools trade with my money or my keys?** It varies. Venue terminals use your venue account. Some Polymarket bots are self-custodial and sign from your wallet; others hold funds. This directory does not rate custody; read each tool's docs and start small.
 
-Last automated link check: 2026-11-16
+Last automated link check: 2026-08-27
 
 ## How verification works
 
