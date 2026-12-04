@@ -6093,5 +6093,27 @@
   "sources": [
    "https://github.com/bmorphism/manifold-mcp-server"
   ]
+ },
+ {
+  "name": "PolyEdgeFinder",
+  "url": "https://polyedgefinder.co/en",
+  "category": "Analytics & Whale Tracking",
+  "description": "Compare settled Polymarket crypto Up/Down outcomes by time slot and inspect public wallet trades. Optional paid Telegram alerts follow new trades for a selected wallet.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Free web analytics. Telegram Alerts from 250 Stars per 30 days.",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Wallet Finder and BTC 15m statistics returned HTTP 200 on 2026-12-04. The project’s public Telegram channel contains dated research and tool examples.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   "https://polyedgefinder.co/en/wallets",
+   "https://polyedgefinder.co/en/stats/btc/15m",
+   "https://t.me/PolyEdgeFinder/558"
+  ]
  }
 ]
