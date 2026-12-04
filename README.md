@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**289 tools. 233 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -14,7 +14,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Trading Bots & Chat Trading](#trading-bots--chat-trading) (25)
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
-- [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
+- [Analytics & Whale Tracking](#analytics--whale-tracking) (43)
 - [Alerts](#alerts) (11)
 - [AI Agents & Research](#ai-agents--research) (49)
 - [Data & APIs](#data--apis) (58)
@@ -141,6 +141,7 @@ Analytics tools read Polymarket's on-chain data and Kalshi's public feeds to sho
 | [MobyScreener](https://www.mobyscreener.com/predictions-feed) | Smart-money screener whose Polymarket predictions feed showed top traders' buys and sells. The web feed now redirects users to the Moby mobile app. | Polymarket | No | Free; Pro upgrade for token teams $150 | Live · 2026-08-27 |
 | [Parsec](https://parsec.fi/polymarket) | Onchain analytics product with a Polymarket view of flow, live trades, top holders and open interest. Parsec now bills itself as an AI researcher for onchain markets. | Polymarket | No | Not published | Unverified · 2026-08-27 |
 | [Polycool](https://polycool.live/) | Discovery app for prediction markets that surfaces top wallets, live activity and trends, with a free Telegram alert bot for smart-money trades. | Polymarket | ? | Free app; 1% per trade reported by third parties | Live · 2026-08-27 |
+| [PolyEdgeFinder](https://polyedgefinder.co/en) | Compare settled Polymarket crypto Up/Down outcomes by time slot and inspect public wallet trades. Optional paid Telegram alerts follow new trades for a selected wallet. | Polymarket | No | Free web analytics. Telegram Alerts from 250 Stars per 30 days. | Live · 2026-12-04 |
 | [Polyguana](https://polyguana.net/) | Prediction market tracker with live rankings, events, resolved-market archive, watchlists, alerts and a heatmap; the old .com now redirects to X. | Polymarket | ? | Free | Live · 2026-08-27 |
 | [PolyInsider](https://polyinsider.io) | Free live tape of Polymarket whale bets over $5,000, first-time wallets, news matched to markets and a 3D globe of geo-tagged markets. | Polymarket | No | Free | Live · 2026-08-27 |
 | [Polylerts](https://t.me/Polylerts_bot) | Free Telegram bot by @0xRacerAlt that follows up to 15 Polymarket wallets, sends trade alerts and produces P&L, win-rate and category reports per wallet. | Polymarket | No | Free | Live · 2026-08-27 |
