@@ -547,22 +547,23 @@
  },
  {
   "name": "Polycool",
-  "url": "https://polycool.live/",
+  "url": "https://polycoolapp.com/",
   "category": "Analytics & Whale Tracking",
-  "description": "Discovery app for prediction markets that surfaces top wallets, live activity and trends, with a free Telegram alert bot for smart-money trades.",
+  "description": "Mobile app for Polymarket copy trading: copy top traders automatically, follow smart money in real time and trade 30,000+ prediction markets.",
   "venues": [
    "Polymarket"
   ],
-  "executes_trades": null,
-  "pricing": "Free app; 1% per trade reported by third parties",
+  "executes_trades": true,
+  "pricing": "Free app; 1% per trade",
   "open_source": false,
   "github": null,
   "backers": null,
   "status": "live",
-  "status_note": "Site loaded on 2026-08-27 with meta description 'analytics and discovery app for prediction markets'.",
-  "last_verified": "2026-08-27",
+  "status_note": "Site loads at polycoolapp.com (moved from polycool.live), checked 2026-12-05.",
+  "last_verified": "2026-12-05",
   "sources": [
-   "https://polycool.live/"
+   "https://polycoolapp.com/",
+   "https://polycoolapp.com/about"
   ]
  },
  {

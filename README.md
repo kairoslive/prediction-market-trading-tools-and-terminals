@@ -1,10 +1,10 @@
 # Best Tools to Trade Prediction Markets (2026): Verified Directory
 
-Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
+Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-12-05.
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-12-05.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -140,7 +140,7 @@ Analytics tools read Polymarket's on-chain data and Kalshi's public feeds to sho
 | [MentionMetrix](https://www.mentionmetrix.com/) | Dashboard counting how often words appear in speeches, briefings and earnings calls, with filters and trend charts for Kalshi and Polymarket mention markets. | Polymarket, Kalshi | No | Not published | Live · 2026-08-27 |
 | [MobyScreener](https://www.mobyscreener.com/predictions-feed) | Smart-money screener whose Polymarket predictions feed showed top traders' buys and sells. The web feed now redirects users to the Moby mobile app. | Polymarket | No | Free; Pro upgrade for token teams $150 | Live · 2026-08-27 |
 | [Parsec](https://parsec.fi/polymarket) | Onchain analytics product with a Polymarket view of flow, live trades, top holders and open interest. Parsec now bills itself as an AI researcher for onchain markets. | Polymarket | No | Not published | Unverified · 2026-08-27 |
-| [Polycool](https://polycool.live/) | Discovery app for prediction markets that surfaces top wallets, live activity and trends, with a free Telegram alert bot for smart-money trades. | Polymarket | ? | Free app; 1% per trade reported by third parties | Live · 2026-08-27 |
+| [Polycool](https://polycoolapp.com/) | Mobile app for Polymarket copy trading: copy top traders automatically, follow smart money in real time and trade 30,000+ prediction markets. | Polymarket | Yes | Free app; 1% per trade | Live · 2026-12-05 |
 | [Polyguana](https://polyguana.net/) | Prediction market tracker with live rankings, events, resolved-market archive, watchlists, alerts and a heatmap; the old .com now redirects to X. | Polymarket | ? | Free | Live · 2026-08-27 |
 | [PolyInsider](https://polyinsider.io) | Free live tape of Polymarket whale bets over $5,000, first-time wallets, news matched to markets and a 3D globe of geo-tagged markets. | Polymarket | No | Free | Live · 2026-08-27 |
 | [Polylerts](https://t.me/Polylerts_bot) | Free Telegram bot by @0xRacerAlt that follows up to 15 Polymarket wallets, sends trade alerts and produces P&L, win-rate and category reports per wallet. | Polymarket | No | Free | Live · 2026-08-27 |
@@ -428,7 +428,7 @@ Kept for the record so nobody routes money through a dead tool. Each row states 
 
 **Do these tools trade with my money or my keys?** It varies. Venue terminals use your venue account. Some Polymarket bots are self-custodial and sign from your wallet; others hold funds. This directory does not rate custody; read each tool's docs and start small.
 
-Last automated link check: 2026-11-16
+Last automated link check: 2026-08-27
 
 ## How verification works
 
