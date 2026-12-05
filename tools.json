@@ -6093,5 +6093,26 @@
   "sources": [
    "https://github.com/bmorphism/manifold-mcp-server"
   ]
+ },
+ {
+  "name": "NeuPortal Forecast Ledger",
+  "url": "https://neuportal.ai/experiment",
+  "category": "AI Agents & Research",
+  "description": "Free public log of AI probabilities on Polymarket questions. Each forecast is timestamped in Bitcoin via OpenTimestamps before resolution and Brier scored against the market price, misses included.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Free",
+  "open_source": false,
+  "github": "https://github.com/neuportalai-ui/experiment-proofs",
+  "backers": null,
+  "status": "live",
+  "status_note": "Vendor submission. Page loaded on 2026-12-05 with the forecast ledger and calibration buckets; OpenTimestamps proofs are in the linked GitHub repo.",
+  "last_verified": "2026-12-05",
+  "sources": [
+   "https://neuportal.ai/experiment",
+   "https://github.com/neuportalai-ui/experiment-proofs"
+  ]
  }
 ]
