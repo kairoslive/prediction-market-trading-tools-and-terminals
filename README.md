@@ -1,10 +1,10 @@
 # Best Tools to Trade Prediction Markets (2026): Verified Directory
 
-Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
+Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-12-05.
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**289 tools. 233 live or in beta. 8 shut down or expired. Last full verification: 2026-12-05.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -16,7 +16,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
 - [Alerts](#alerts) (11)
-- [AI Agents & Research](#ai-agents--research) (49)
+- [AI Agents & Research](#ai-agents--research) (50)
 - [Data & APIs](#data--apis) (58)
 - [Dashboards](#dashboards) (12)
 - [Infrastructure & DeFi](#infrastructure--defi) (23)
@@ -214,6 +214,7 @@ AI agents research markets, estimate probabilities and in some cases place trade
 | [Inside Edge](https://inside.fyi/) | Paste a Polymarket link to get an AI probability estimate, key drivers and a quantified edge versus the market price. Pro tier adds ongoing updates. | Polymarket | No | Free + Pro (price not published) | Unreachable · 2026-08-27 |
 | [last30days](https://github.com/mvanhorn/last30days-skill) | Agent skill that researches a topic from the past 30 days across Reddit, X, YouTube, Hacker News, Polymarket odds and the web, then writes a sourced summary. | Polymarket | No | Free | Live · 2026-08-27 |
 | [MiroShark](https://github.com/MiroShark/MiroShark) | Open-source swarm simulator that spawns 100+ LLM personas across a mock X, Reddit and Polymarket-style market to see how a scenario shifts probabilities. About $1 per run; AGPL-3.0. | Polymarket (simulated) | No | About $1 per simulation (self-hosted API costs) | Live · 2026-08-27 |
+| [NeuPortal Forecast Ledger](https://neuportal.ai/experiment) ([source](https://github.com/neuportalai-ui/experiment-proofs)) | Free public log of AI probabilities on Polymarket questions. Each forecast is timestamped in Bitcoin via OpenTimestamps before resolution and Brier scored against the market price, misses included. | Polymarket | No | Free | Live · 2026-12-05 |
 | [Octagon AI](https://octagonai.co/) | Continuously refreshed research reports on Kalshi events comparing a model probability with the live price, with cited sources. Polymarket listed as coming soon. CLI and API for self-directed action. | Kalshi, Polymarket | No | Plus $17/mo, Pro $41/mo, Enterprise custom; 15-day trial | Live · 2026-08-27 |
 | [oracle3](https://github.com/YichengYang-Ethan/oracle3) | Apache-2.0 research engine that prices Kalshi, Polymarket and DFlow contracts with a Wang Transform fit on 291k resolved markets, runs constraint-based arbitrage checks and Kelly sizing in paper-trading mode. | Kalshi, Polymarket, DFlow | No | Free (self-hosted) | Live · 2026-08-27 |
 | [PnLClaw Community](https://pnlclaw.com) ([source](https://github.com/YicunAI/Pnlclaw-community)) | Local-first AGPL quant platform where an AI agent turns natural language into YAML strategies, then backtests, paper trades and live runs on crypto and prediction markets. MCP extensible. | Polymarket | Yes | Free | Live · 2026-08-27 |
@@ -428,7 +429,7 @@ Kept for the record so nobody routes money through a dead tool. Each row states 
 
 **Do these tools trade with my money or my keys?** It varies. Venue terminals use your venue account. Some Polymarket bots are self-custodial and sign from your wallet; others hold funds. This directory does not rate custody; read each tool's docs and start small.
 
-Last automated link check: 2026-11-16
+Last automated link check: 2026-08-27
 
 ## How verification works
 
