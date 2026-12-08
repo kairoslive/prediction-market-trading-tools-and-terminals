@@ -6093,5 +6093,26 @@
   "sources": [
    "https://github.com/bmorphism/manifold-mcp-server"
   ]
+ },
+ {
+  "name": "Ledger Check",
+  "url": "https://ledger-check-offline.aware-hinny-8543.chatgpt.site/",
+  "category": "Analytics & Whale Tracking",
+  "description": "Compares a Polymarket bot journal with wallet CSV cash flows and shows the source rows behind each difference. The Python CLI compares runs against a saved baseline.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Free browser demo; Pro CLI US$49 once",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "The public demo contains a sample journal and wallet export. The Gumroad product page lists a US$49 ZIP and opens a checkout. Verified on 2026-12-08.",
+  "last_verified": "2026-12-08",
+  "sources": [
+   "https://ledger-check-offline.aware-hinny-8543.chatgpt.site/",
+   "https://koniquest72.gumroad.com/l/ledger-check-pro"
+  ]
  }
 ]
