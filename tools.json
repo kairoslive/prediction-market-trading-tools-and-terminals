@@ -6093,5 +6093,28 @@
   "sources": [
    "https://github.com/bmorphism/manifold-mcp-server"
   ]
+ },
+ {
+  "name": "EventSettle",
+  "url": "https://eventsettle.app",
+  "category": "Trading Bots & Chat Trading",
+  "description": "Independent Telegram bot and Mini App for eligible YES/NO prediction markets on Solana. Jupiter supplies market data and execution; users review the quote and fees before PIN-signing a trade.",
+  "venues": [
+   "Jupiter",
+   "Solana"
+  ],
+  "executes_trades": true,
+  "pricing": "1% of executed BUY principal on eligible BUYs; no EventSettle trading fee on new sells, claims or withdrawals",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Website, fees page and Telegram bot page (t.me/EventSettleBot) loaded on 2026-12-08.",
+  "last_verified": "2026-12-08",
+  "sources": [
+   "https://eventsettle.app",
+   "https://eventsettle.app/fees",
+   "https://t.me/EventSettleBot"
+  ]
  }
 ]

@@ -1,17 +1,17 @@
 # Best Tools to Trade Prediction Markets (2026): Verified Directory
 
-Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
+Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-12-08.
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**289 tools. 233 live or in beta. 8 shut down or expired. Last full verification: 2026-12-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
 ## Contents
 
 - [Terminals & Aggregators](#terminals--aggregators) (30)
-- [Trading Bots & Chat Trading](#trading-bots--chat-trading) (25)
+- [Trading Bots & Chat Trading](#trading-bots--chat-trading) (26)
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
@@ -70,6 +70,7 @@ Trading bots place orders on Polymarket or Kalshi from Telegram, Discord or a sc
 |---|---|---|---|---|---|
 | [Bankr](https://bankr.bot/) ([source](https://github.com/BankrBot/skills)) | Chat-driven crypto agent on X and a private terminal that swaps into USDC and places Polymarket bets from a message. Agent skills are published on GitHub. | Polymarket | Yes | Bankr Club $20/mo in BNKR, or Max Mode with LLM credits | Live · 2026-08-27 |
 | [direkturcrypto/polymarket-terminal](https://github.com/direkturcrypto/polymarket-terminal) | Node.js bot suite for Polymarket with three strategies: maker-rebate market making on 15-minute crypto markets, wallet copy trading, and staggered order book sniping. Includes simulation modes. | Polymarket | Yes | Free | Live · 2026-08-27 |
+| [EventSettle](https://eventsettle.app) | Independent Telegram bot and Mini App for eligible YES/NO prediction markets on Solana. Jupiter supplies market data and execution; users review the quote and fees before PIN-signing a trade. | Jupiter, Solana | Yes | 1% of executed BUY principal on eligible BUYs; no EventSettle trading fee on new sells, claims or withdrawals | Live · 2026-12-08 |
 | [Homerun](https://github.com/braedonsaunders/homerun) | Self-hosted platform for writing Python strategies and data sources, backtesting with order book replay, then paper or live trading on Polymarket and Kalshi. Ships 25+ strategies, copy trading, LLM scoring. | Polymarket, Kalshi | Yes | Free | Live · 2026-08-27 |
 | [KalshiMarketMaker](https://github.com/rodlaf/KalshiMarketMaker) | Python market making bot for Kalshi. Selects binary markets by volume and spread, runs an Avellaneda-Stoikov worker per market with inventory limits, portfolio caps and order cleanup on deselection. | Kalshi | Yes | Free | Live · 2026-08-27 |
 | [Nothing Ever Happens](https://github.com/sterlingcrispin/nothing-ever-happens) | Async Python bot that buys NO below a price cap on standalone non-sports Polymarket markets. Paper exchange by default; live orders require three explicit environment flags. Described as a meme. | Polymarket | Yes | Free | Live · 2026-08-27 |
