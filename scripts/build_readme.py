@@ -13,7 +13,11 @@ by = collections.defaultdict(list)
 for t in tools: by[t["category"]].append(t)
 live = [t for t in tools if t["status"] in ("live","beta")]
 dead = [t for t in tools if t["status"] in ("shut_down","domain_expired")]
-today = max(t["last_verified"] for t in tools)
+# Census-wide dates are not max(last_verified): one new row is not a full recheck.
+# Keep the full-verification date already in the README.
+previous = (ROOT / "README.md").read_text()
+found = re.search(r"Last full verification: (\d{4}-\d{2}-\d{2})", previous)
+today = found.group(1) if found else max(t["last_verified"] for t in tools)
 out = []
 out.append("# Best Tools to Trade Prediction Markets (2026): Verified Directory\n")
 out.append(f"Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the {len(by.get('Data & APIs',[]))} APIs and SDKs are each in their own section. Everything was re-checked on {today}.\n")
@@ -71,11 +75,11 @@ FAQ = [
  ("Do these tools trade with my money or my keys?", "It varies. Venue terminals use your venue account. Some Polymarket bots are self-custodial and sign from your wallet; others hold funds. This directory does not rate custody; read each tool's docs and start small."),
 ]
 for q,a in FAQ: out.append(f"**{q}** {a}\n")
-out.append("Last automated link check: 2026-08-27\n")
+out.append("Latest automated link check: [workflow runs](https://github.com/kairoslive/prediction-market-trading-tools-and-terminals/actions/workflows/link-check.yml); open failures are tracked in the [link-check issue](https://github.com/kairoslive/prediction-market-trading-tools-and-terminals/issues?q=is%3Aissue+is%3Aopen+label%3Alink-check).\n")
 out.append("## How verification works\n")
 out.append("- **Status** is set from evidence, never from a vendor's own claim: `live` means the site loads and shows current activity; `beta` means the vendor labels it so; `shut_down` needs a shutdown notice or a news article; `domain_expired` needs a registrar or parking page; `unreachable` means it failed our check and no other signal was found; `unverified` means we have not checked it yet.")
 out.append("- **Executes** is Yes only if the tool places orders on a venue itself. Alert bots, screeners, and dashboards that link out to a venue are No.")
-out.append("- **A weekly GitHub Action** re-fetches every URL. Failures open an issue rather than editing the table, so a bot never marks a tool dead on a transient error; a human confirms.")
+out.append("- **A weekly GitHub Action** re-fetches every URL. Failures are listed in a single open issue that each run updates and closes once every link passes, rather than editing the table, so a bot never marks a tool dead on a transient error; a human confirms.")
 out.append("- **Descriptions** describe function. We do not repeat accuracy percentages, ROI claims, or 'first' claims from vendor copy.")
 out.append("- Every field has a `sources` list in `tools.json` with the pages we loaded.\n")
 out.append("## Contributing\n")
