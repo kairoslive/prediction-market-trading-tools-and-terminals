@@ -623,9 +623,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "tryokbet.com and okbet.trade both loaded on 2026-08-27 with a live market grid; FAQ lists 1% base fee.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "okbet.trade and www returned HTTP 503 on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://tryokbet.com/",
    "https://okbet.trade/",
@@ -901,9 +901,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "Site and docs loaded on 2026-08-27 with launch link; the FAQ lists a fees question without an answer.",
-  "last_verified": "2026-08-27",
+  "status": "domain_expired",
+  "status_note": "polyxbot.org fails DNS on 2026-12-09; whois shows registry expiry 2026-10-01 and status redemptionPeriod.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://www.polyxbot.org/",
    "https://docs.polyxbot.org/"
@@ -988,9 +988,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "Site loaded on 2026-08-27 with 'Enter App' and partner logos for Polymarket, Hyperliquid, Jupiter, Pyth; earlier reports called it invite-only beta.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "polylayer.xyz has no DNS records on 2026-12-09 although whois shows the domain registered; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://polylayer.xyz/"
   ]
@@ -1370,9 +1370,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "Site loaded 2026-08-27 citing 1,940+ monitored markets; docs and API marked coming soon.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "polytale.live fails DNS on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://polytale.live/"
   ]
@@ -1539,9 +1539,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "Site loaded 2026-08-27; DappBay listing confirms venue coverage and Android app.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "tatortrader.quickintel.io returns HTTP 404 on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://tatortrader.quickintel.io/",
    "https://dappbay.bnbchain.org/detail/tator-trader"
@@ -2446,9 +2446,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "Homepage loaded 2026-08-27 showing dashboard preview and $9.99/week pricing.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "polytrack.cash fails DNS on 2026-12-09; failed every weekly link check since at least 2026-11-23.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://polytrack.cash/"
   ]
@@ -2532,9 +2532,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "Homepage loaded 2026-08-27 describing in-app execution and $AION.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "future.fun and www fail DNS on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://www.future.fun/"
   ]
@@ -3844,9 +3844,9 @@
   "open_source": false,
   "github": null,
   "backers": null,
-  "status": "live",
-  "status_note": "Site loaded 2026-08-27 showing live market tracking and a Pro tier.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "predictionsterminal.com returns HTTP 402 (Vercel payment required) on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://predictionsterminal.com"
   ]
@@ -5265,9 +5265,9 @@
   "open_source": true,
   "github": "https://github.com/txbabaxyz/polyrec",
   "backers": null,
-  "status": "live",
-  "status_note": "GitHub repo has 349 stars, last push 2026-07-21; README read 2026-08-27.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "GitHub repository returns 404 (deleted or made private) on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://github.com/txbabaxyz/polyrec"
   ]
@@ -5447,9 +5447,9 @@
   "open_source": true,
   "github": "https://github.com/aulekator/Polymarket-BTC-15-Minute-Trading-Bot",
   "backers": null,
-  "status": "live",
-  "status_note": "GitHub repo has 572 stars, last push 2026-02-28; README read 2026-08-27.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "GitHub repository returns 404 (deleted or made private) on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://github.com/aulekator/Polymarket-BTC-15-Minute-Trading-Bot"
   ]
@@ -5467,9 +5467,9 @@
   "open_source": true,
   "github": "https://github.com/FrondEnt/PolymarketBTC15mAssistant",
   "backers": null,
-  "status": "live",
-  "status_note": "GitHub repo has 984 stars, last push 2026-01-29; README read 2026-08-27.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "GitHub repository returns 404 (deleted or made private) on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://github.com/FrondEnt/PolymarketBTC15mAssistant"
   ]
@@ -5754,9 +5754,9 @@
   "open_source": true,
   "github": "https://github.com/Novals83/5min-btc-polymarket",
   "backers": null,
-  "status": "live",
-  "status_note": "Repo has 746 stars and was last pushed 2026-04-11; requires a separate Polymarket execution stack and credentials.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "GitHub repository returns 404 (deleted or made private) on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://github.com/Novals83/5min-btc-polymarket"
   ]
@@ -5966,9 +5966,9 @@
   "open_source": true,
   "github": "https://github.com/aryankeluskar/polymarket-mcp",
   "backers": null,
-  "status": "live",
-  "status_note": "Smithery listing loaded 2026-08-27; repo pushed 2026-08-07 and its README claims 50k users in March 2026.",
-  "last_verified": "2026-08-27",
+  "status": "unreachable",
+  "status_note": "Smithery listing returns HTTP 404 on 2026-12-09; failed every weekly link check since at least 2026-11-09.",
+  "last_verified": "2026-12-09",
   "sources": [
    "https://smithery.ai/server/@aryankeluskar/polymarket-mcp",
    "https://github.com/aryankeluskar/polymarket-mcp"
