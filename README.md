@@ -15,7 +15,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
-- [Alerts](#alerts) (11)
+- [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
 - [Data & APIs](#data--apis) (58)
 - [Dashboards](#dashboards) (12)
@@ -179,6 +179,7 @@ Alert tools push price moves, new markets and whale trades to Telegram, Discord,
 |---|---|---|---|---|---|
 | [alerts chat](https://alerts.chat/) | Telegram bot that sent user-defined price alerts for Polymarket and Kalshi markets. Site and X account are no longer reachable. | Polymarket, Kalshi | No | Not published | Unreachable · 2026-08-27 |
 | [ElonTweets Live](https://elontweets.live/) | Live counter of Elon Musk's posting pace with Telegram notifications, aimed at traders of Polymarket tweet-count markets. | Polymarket | No | Not published | Live · 2026-08-27 |
+| [ODDS/MATE](https://www.oddsmate.ai) | Conversational AI assistant on iMessage that compares odds across Polymarket, Kalshi, FanDuel, DraftKings and BetMGM, and sends whale, volume and line-move alerts by text. Also on X as @oddsmate_ai. | Polymarket, Kalshi, FanDuel, DraftKings, BetMGM | No | Not published | Live · 2026-12-04 |
 | [PolyAlertHub](https://polyalerthub.com/) | Polymarket alert and analytics service with whale, fresh wallet, smart money and price alerts by email or Telegram, plus a zero-markup trading terminal. | Polymarket | Yes | Free tier; paid plans not published on site | Live · 2026-08-27 |
 | [PolyIntel](https://t.me/PolyIntel_bot) | Telegram bot that scores Polymarket wallets for possible insider or whale behavior and posts periodic alerts with portfolio and probability context. | Polymarket | No | Not published | Unverified · 2026-08-27 |
 | [Polymarket JB Bot](https://t.me/polymarket_jb_bot) | Community Telegram bot by @123olp that sends Polymarket arbitrage alerts, order-book depth signals and a closing-market scanner, with tiered filtering and auto-translation. | Polymarket | No | Free | Unverified · 2026-08-27 |

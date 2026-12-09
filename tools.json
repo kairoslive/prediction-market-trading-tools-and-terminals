@@ -3153,6 +3153,31 @@
   ]
  },
  {
+  "name": "ODDS/MATE",
+  "url": "https://www.oddsmate.ai",
+  "category": "Alerts",
+  "description": "Conversational AI assistant on iMessage that compares odds across Polymarket, Kalshi, FanDuel, DraftKings and BetMGM, and sends whale, volume and line-move alerts by text. Also on X as @oddsmate_ai.",
+  "venues": [
+   "Polymarket",
+   "Kalshi",
+   "FanDuel",
+   "DraftKings",
+   "BetMGM"
+  ],
+  "executes_trades": false,
+  "pricing": "Not published",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Homepage https://www.oddsmate.ai/ returned HTTP 200 on 2026-12-04 and describes an iMessage assistant that compares odds across Polymarket, Kalshi, FanDuel, DraftKings and BetMGM, with whale, volume and line-move alerts by text. The trade-from-texts section is marked Coming Soon. https://x.com/oddsmate_ai loaded the same day as ODDS/MATE (@ODDSMATE_ai).",
+  "last_verified": "2026-12-04",
+  "sources": [
+   "https://www.oddsmate.ai/",
+   "https://x.com/oddsmate_ai"
+  ]
+ },
+ {
   "name": "Goldsky",
   "url": "https://goldsky.com/",
   "category": "Infrastructure & DeFi",
