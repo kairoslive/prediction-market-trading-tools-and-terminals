@@ -6140,5 +6140,26 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "PrognosX",
+  "url": "https://prognosx.com/en",
+  "category": "Analytics & Whale Tracking",
+  "description": "Sports data terminal for Polymarket showing large bets before the match and match cards, with a free tier on a 30 minute delay and a paid Pro plan.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Free (30 minute delay); Pro $9 a month",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site and pricing page loaded 2026-12-10; pricing page lists Free and Pro plans.",
+  "last_verified": "2026-12-10",
+  "sources": [
+   "https://prognosx.com/en",
+   "https://prognosx.com/en/pricing"
+  ]
  }
 ]
