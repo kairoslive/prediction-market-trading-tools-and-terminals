@@ -92,7 +92,7 @@ Trading bots place orders on Polymarket or Kalshi from Telegram, Discord or a sc
 | [Predicton](https://predicton-guide.gitbook.io/) | Telegram mini app on TON that trades Polymarket markets with USDT via TON Connect, with cross-chain routing handled by STON.fi Omniston. | Polymarket, TON | Yes | Not published | Unverified · 2026-08-27 |
 | [Rocket](https://userocket.app/) | Telegram and X trading bot for Polymarket and Predict.fun with sub-second orders, copy trading and wallet analytics; also building a MegaETH prediction protocol. | Polymarket, Predict.fun | Yes | 0% fees (per project statements) | Live · 2026-08-27 |
 | [TatorTrader](https://tatortrader.quickintel.io/) | Quick Intel's chat agent for swaps across 20+ chains with token scam checks and prediction market bets on Polymarket, Myriad, Limitless and Kalshi via X, Telegram, WhatsApp, Farcaster or web. | Polymarket, Myriad, Limitless, Kalshi | Yes | Not published | Unreachable · 2026-12-09 |
-| [TurbineFi](https://www.turbinefi.com/) | No-code bot studio: describe a strategy in English, backtest it on 30 days of Kalshi and Polymarket data, then deploy to cloud sandboxes. Manifold listed as coming soon. | Kalshi, Polymarket, Manifold | Yes | Starter $19/mo, Basic $99/mo, Pro $199/mo; 7-day trial | Live · 2026-08-27 |
+| [TurbineFi](https://www.turbinefi.com/) | No-code bot studio: describe a strategy in English, backtest it on recorded Kalshi order books, then run it in Paper or Live 24/7 in the cloud. | Kalshi, Polymarket | Yes | Starter $29/mo, Basic $99/mo, Pro $995/mo; annual 50% off; no free trial | Live · 2026-12-14 |
 
 ## Arbitrage
 

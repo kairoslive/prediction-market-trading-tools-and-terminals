@@ -1656,22 +1656,22 @@
   "name": "TurbineFi",
   "url": "https://www.turbinefi.com/",
   "category": "Trading Bots & Chat Trading",
-  "description": "No-code bot studio: describe a strategy in English, backtest it on 30 days of Kalshi and Polymarket data, then deploy to cloud sandboxes. Manifold listed as coming soon.",
+  "description": "No-code bot studio: describe a strategy in English, backtest it on recorded Kalshi order books, then run it in Paper or Live 24/7 in the cloud.",
   "venues": [
    "Kalshi",
-   "Polymarket",
-   "Manifold"
+   "Polymarket"
   ],
   "executes_trades": true,
-  "pricing": "Starter $19/mo, Basic $99/mo, Pro $199/mo; 7-day trial",
+  "pricing": "Starter $29/mo, Basic $99/mo, Pro $995/mo; annual 50% off; no free trial",
   "open_source": false,
   "github": null,
   "backers": "Avalanche, OrangeDAO",
   "status": "live",
-  "status_note": "www site loaded 2026-08-27 with pricing table and live venue list.",
-  "last_verified": "2026-08-27",
+  "status_note": "Pricing page loaded 2026-12-14 with Starter, Basic and Pro plans and monthly and annual prices.",
+  "last_verified": "2026-12-14",
   "sources": [
-   "https://www.turbinefi.com/"
+   "https://www.turbinefi.com/",
+   "https://www.turbinefi.com/pricing"
   ]
  },
  {
