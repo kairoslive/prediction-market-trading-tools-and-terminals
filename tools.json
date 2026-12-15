@@ -6140,5 +6140,28 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "ProbScout",
+  "url": "https://probscout.com/",
+  "category": "AI Agents & Research",
+  "description": "AI prediction market analyzer for Polymarket and Kalshi comparing independent GPT and Claude probability estimates, resolution rules, cited evidence, and public trader activity.",
+  "venues": [
+   "Polymarket",
+   "Kalshi"
+  ],
+  "executes_trades": false,
+  "pricing": "Limited free catalog; paid AI research",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Homepage and pricing page loaded on 2026-12-15; public research article dated 2026-12-12. Paid AI research not independently tested.",
+  "last_verified": "2026-12-15",
+  "sources": [
+   "https://probscout.com/",
+   "https://probscout.com/en/pricing",
+   "https://probscout.com/en/blog/congress-stock-trading-ban-polymarket-2026"
+  ]
  }
 ]

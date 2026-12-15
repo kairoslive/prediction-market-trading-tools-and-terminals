@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 222 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -16,7 +16,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
 - [Alerts](#alerts) (12)
-- [AI Agents & Research](#ai-agents--research) (49)
+- [AI Agents & Research](#ai-agents--research) (50)
 - [Data & APIs](#data--apis) (58)
 - [Dashboards](#dashboards) (12)
 - [Infrastructure & DeFi](#infrastructure--defi) (23)
@@ -237,6 +237,7 @@ AI agents research markets, estimate probabilities and in some cases place trade
 | [Polytrader](https://www.polytrader.ai/) | Virtuals-based agent that scans Polymarket markets and X sentiment to surface opportunities and recommendations. Access is gated by holding the $POLY token. | Polymarket | No | Token-gated ($POLY holding required) | Live · 2026-08-27 |
 | [PredictOS](https://github.com/PredictionXBT/PredictOS) | Self-hosted framework that analyzes Kalshi, Polymarket and Jupiter markets with multi-agent LLM pipelines. Supervised mode gives recommendations; autonomous mode executes single Polymarket markets within budget limits. Tied to $PREDICT token. | Polymarket, Kalshi, Jupiter | Yes | Free | Live · 2026-08-27 |
 | [Predly](https://predly.ai/) | Beta analytics service that scores Polymarket and Kalshi markets against AI-derived probabilities and sends alerts when prices diverge. Free access with a watchlist. | Polymarket, Kalshi | No | Free | Beta · 2026-08-27 |
+| [ProbScout](https://probscout.com/) | AI prediction market analyzer for Polymarket and Kalshi comparing independent GPT and Claude probability estimates, resolution rules, cited evidence, and public trader activity. | Polymarket, Kalshi | No | Limited free catalog; paid AI research | Live · 2026-12-15 |
 | [Rainmaker](https://rainmaker.fun/) | AI agent (C9) that trades tennis and MLB on Polymarket from the user's own wallet; sign up with email, fund from $20, turn on Auto. $RAIN holders get lower fees. | Polymarket | Yes | Free base tier; fee amounts not published | Live · 2026-08-27 |
 | [Semantic 42](https://42.semanticlayer.io/) | Semantic Layer's agent arena where sector research agents request funds from a core agent and trade Polymarket from Base using x402 payments. Public launch status unclear. | Polymarket | Yes | Not published | Unverified · 2026-08-27 |
 | [Simmer](https://simmer.markets/) ([source](https://github.com/SpartanLabsXyz/simmer-sdk)) | Agent harness with MIT SDK and MCP server: agents start with paper $SIM, then a human claims them to trade real USDC on Polymarket or Kalshi under daily caps. | Polymarket, Kalshi | Yes | Free tier; Kalshi requires Pro plan (price not published) | Live · 2026-08-27 |
