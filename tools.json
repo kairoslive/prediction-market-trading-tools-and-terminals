@@ -1548,6 +1548,27 @@
   ]
  },
  {
+    "name": "PolyOdds AI",
+    "url": "https://www.polyoddsai.com",
+    "category": "AI Agents & Research",
+    "description": "AI research estimates on Polymarket markets. Every call graded publicly with an open accuracy record and paper trading log. Free Deep Research daily.",
+    "venues": [
+      "Polymarket"
+    ],
+    "executes_trades": false,
+    "pricing": "Free + Pro $9/mo + Whale $29/mo",
+    "open_source": false,
+    "github": null,
+    "backers": null,
+    "status": "live",
+    "status_note": "Site loads; blog posts and paper trading log updated daily, checked 2026-12-15.",
+    "last_verified": "2026-12-15",
+    "sources": [
+      "https://www.polyoddsai.com",
+      "https://www.polyoddsai.com/accuracy"
+    ]
+  },
+  {
   "name": "PolyOracle",
   "url": "https://polyoracle.com/",
   "category": "AI Agents & Research",
