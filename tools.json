@@ -6140,5 +6140,26 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "Ledger Check",
+  "url": "https://koni20.github.io/ledger-check-demo/",
+  "category": "Analytics & Whale Tracking",
+  "description": "Compares a Polymarket bot journal with wallet CSV cash flows and shows the source rows behind each difference. The Python CLI compares runs against a saved baseline.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Free browser demo; Pro CLI US$49 once",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "The GitHub Pages demo loaded with fictional examples on 2026-12-15. The US$49 CLI checkout was verified on 2026-12-08.",
+  "last_verified": "2026-12-15",
+  "sources": [
+   "https://koni20.github.io/ledger-check-demo/",
+   "https://koniquest72.gumroad.com/l/ledger-check-pro"
+  ]
  }
 ]
