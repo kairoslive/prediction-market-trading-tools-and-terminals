@@ -6140,5 +6140,27 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "Provorum",
+  "url": "https://provorum.com/markets",
+  "category": "Analytics & Whale Tracking",
+  "description": "Ranks about 600 Polymarket traders across every leaderboard category, with each record hashed into a public ledger anchored in Bitcoin via OpenTimestamps.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Free leaderboards; Pro from $15/week",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site and /markets loaded 2026-12-16; public hash ledger mirrored at github.com/provorum/ledger. Vendor submission.",
+  "last_verified": "2026-12-16",
+  "sources": [
+   "https://provorum.com/markets",
+   "https://provorum.com/pricing",
+   "https://github.com/provorum/ledger"
+  ]
  }
 ]
