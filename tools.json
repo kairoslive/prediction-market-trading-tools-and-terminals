@@ -6140,5 +6140,25 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
- }
+ },
+{
+  "name": "AI Predictor",
+  "url": "https://aipredictorai.com/",
+  "category": "Analytics & Whale Tracking",
+  "description": "AI powered Polymarket analytics covering market probabilities, smart money, wallet activity, capital flows, market signals, risk assessment and news.",
+  "venues": [
+    "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Free analytics + paid features",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "unverified",
+  "status_note": "Public homepage returned HTTP 200 on 2026-12-16. Functional verification pending.",
+  "last_verified": "2026-12-16",
+  "sources": [
+    "https://aipredictorai.com/"
+  ]
+}
 ]

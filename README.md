@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -14,7 +14,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Trading Bots & Chat Trading](#trading-bots--chat-trading) (25)
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
-- [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
+- [Analytics & Whale Tracking](#analytics--whale-tracking) (43)
 - [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
 - [Data & APIs](#data--apis) (58)
@@ -127,6 +127,7 @@ Analytics tools read Polymarket's on-chain data and Kalshi's public feeds to sho
 
 | Tool | What it does | Venues | Executes | Pricing | Status |
 |---|---|---|---|---|---|
+| [AI Predictor](https://aipredictorai.com/) | AI powered Polymarket analytics covering market probabilities, smart money, wallet activity, capital flows, market signals, risk assessment and news. | Polymarket | No | Free analytics + paid features | Unverified · 2026-12-16 |
 | [BBB](https://docs.bbb.community) | Invitation-only member group offering onchain research tooling across Solana, Ethereum, Base, HyperEVM, Monad, BSC and Polymarket, accessed through a gated Telegram bot. | Polymarket | ? | Not published; invitation-only | Live · 2026-08-27 |
 | [Cookie fun](https://www.cookie.fun/tokens/polymarket) | Social data index showing mindshare, sentiment and top voices per crypto project, including a Polymarket project page. | Polymarket | No | Not published | Live · 2026-08-27 |
 | [Dexu](https://dexu.ai/project/polymarket) | Social analytics for crypto projects with a Polymarket page covering mindshare, sentiment, KOL mentions and posts across X, YouTube, TikTok and Telegram. | Polymarket | No | Free + Standard and Pro plans (prices gated) | Live · 2026-08-27 |
