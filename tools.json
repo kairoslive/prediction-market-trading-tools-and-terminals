@@ -6140,5 +6140,27 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "PolyQuant",
+  "url": "https://polyquant.vip",
+  "category": "Copy Trading & Portfolio",
+  "description": "Non-custodial Polymarket copy trading on Polygon with a public paper trading simulator and an invite-only closed beta waitlist for real-money copying with per-trade and daily limits. Not affiliated with Polymarket.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Paper simulation at no charge; live copying 1% per order plus Polymarket fees",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "beta",
+  "status_note": "Checked 2026-12-18: homepage loads with a wallet board snapshot dated Dec 17, 13:11 UTC, and says 'Not live yet. The list is open.' https://polyquant.vip/start loads a step by step guide to a first paper copy and says 'Live copying is not open yet.' Terms (closed beta, version 2026-12-10) say the beta is by invitation and that simulating is at no charge while real money copying carries a fee; the homepage FAQ lists live copying at 1% of each order's value plus Polymarket fees. Paper copies place no orders, so executes_trades is false for now.",
+  "last_verified": "2026-12-18",
+  "sources": [
+   "https://polyquant.vip",
+   "https://polyquant.vip/start",
+   "https://polyquant.vip/terms"
+  ]
  }
 ]

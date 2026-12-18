@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 222 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -13,7 +13,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Terminals & Aggregators](#terminals--aggregators) (31)
 - [Trading Bots & Chat Trading](#trading-bots--chat-trading) (25)
 - [Arbitrage](#arbitrage) (7)
-- [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
+- [Copy Trading & Portfolio](#copy-trading--portfolio) (7)
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
 - [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
@@ -118,6 +118,7 @@ Copy trading tools mirror named Polymarket wallets, usually for a per-trade fee.
 | [Polyburg](https://polyburg.com/) | Tracks a curated set of profitable Polymarket wallets and sends alerts via Telegram and X; Pro adds confidence scores and sizing guidance. | Polymarket | No | Free; Pro $79/mo; Genesis $359/yr | Live · 2026-08-27 |
 | [PolyCopy](https://polycopy.app) | Copy trading platform for Polymarket with a cost-adjusted Copy Score per trader, one-click copies and automated trader bots on the paid plan. | Polymarket | Yes | Free + Premium $30/mo; 0.5% fee per executed trade | Live · 2026-08-27 |
 | [PolyFund](https://www.polyfund.so/) | Permissionless fund layer on Polymarket: managers launch onchain prediction funds, investors deposit USDC.e, and smart contracts handle performance fees and withdrawals. | Polymarket | Yes | Manager-set fees: up to 3% deposit, up to 30% performance | Live · 2026-08-27 |
+| [PolyQuant](https://polyquant.vip) | Non-custodial Polymarket copy trading on Polygon with a public paper trading simulator and an invite-only closed beta waitlist for real-money copying with per-trade and daily limits. Not affiliated with Polymarket. | Polymarket | No | Paper simulation at no charge; live copying 1% per order plus Polymarket fees | Beta · 2026-12-18 |
 | [PolyVision](https://polyvisionx.com) | Scores any Polymarket wallet 1 to 10 for copy-worthiness using P&L, drawdown and 200+ factors, via Telegram bot, REST API and MCP server. | Polymarket | No | Free tier + Premium $29/mo (7-day trial) | Live · 2026-08-27 |
 | [Zapper](https://zapper.xyz/apps/polymarket) | Multi chain wallet and portfolio tracker whose Polymarket app page shows positions alongside DeFi holdings and NFTs. | Polymarket | No | Free | Live · 2026-08-27 |
 
