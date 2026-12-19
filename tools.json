@@ -6140,5 +6140,27 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "Prediction Tool",
+  "url": "https://predictiontool.ai",
+  "category": "AI Agents & Research",
+  "description": "AI analyzer for Polymarket and Kalshi. Screenshot or paste a market to get AI odds with sources, plus daily AI picks, whale alerts, smart money maps and copy trading.",
+  "venues": [
+   "Polymarket",
+   "Kalshi"
+  ],
+  "executes_trades": false,
+  "pricing": "Free signals + Pro $1 for 3 days, then $39.99/week",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site returned 200 on 2026-12-19 with live AI picks and a pricing page.",
+  "last_verified": "2026-12-19",
+  "sources": [
+   "https://predictiontool.ai",
+   "https://predictiontool.ai/pricing"
+  ]
  }
 ]
