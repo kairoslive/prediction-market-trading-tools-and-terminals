@@ -6140,5 +6140,29 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "Dissonance.fi",
+  "url": "https://dissonance.fi/?utm_source=dir&utm_medium=listing&utm_campaign=kairos",
+  "category": "Analytics & Whale Tracking",
+  "description": "Cross venue intelligence that matches the same event across Kalshi, Polymarket, Limitless and other venues and flags where prices disagree after fees and order book depth.",
+  "venues": [
+   "Kalshi",
+   "Polymarket",
+   "Limitless"
+  ],
+  "executes_trades": false,
+  "pricing": "Free delayed Telegram feed. Pro $9/30 days through 31 Dec ($19 after), $2.10/7 days, $24/90 days",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Home, pricing and track record pages returned HTTP 200 on 2026-12-19; plans API lists Pro $9/30d, Pro Weekly $2.10/7d and Pro 90-Day $24.",
+  "last_verified": "2026-12-19",
+  "sources": [
+   "https://dissonance.fi/",
+   "https://dissonance.fi/pricing",
+   "https://dissonance.fi/track-record"
+  ]
  }
 ]
