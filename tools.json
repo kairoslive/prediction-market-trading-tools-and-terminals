@@ -6140,5 +6140,21 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
- }
+ },
+ {
+  "name": "Tandem",
+  "url": "https://tandem.markets",
+  "category": "Copy Trading & Portfolio",
+  "description": "Copies the Polymarket traders you pick at your size and limits, with free paper bots against the live order book and a score for each trader's past results.",
+  "venues": ["Polymarket"],
+  "executes_trades": true,
+  "pricing": "Free plan; 1% taker fee.",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Checked 2026-12-20: tandem.markets loads, with a public leaderboard of scored Polymarket traders and sign-up for paper and live copy bots. Submitted by the vendor.",
+  "last_verified": "2026-12-20",
+  "sources": ["https://tandem.markets", "https://tandem.markets/app/leaders"]
+}
 ]
