@@ -6145,22 +6145,24 @@
   "name": "Provorum",
   "url": "https://provorum.com/markets",
   "category": "Analytics & Whale Tracking",
-  "description": "Ranks about 600 Polymarket traders across every leaderboard category, with each record hashed into a public ledger anchored in Bitcoin via OpenTimestamps.",
+  "description": "Ranks Polymarket, Kalshi and Hyperliquid traders from every leaderboard category by P&L since tracking began; each recorded position is hash-chained per trader with a public proof page anyone can re-check.",
   "venues": [
-   "Polymarket"
+   "Polymarket",
+   "Kalshi",
+   "Hyperliquid"
   ],
   "executes_trades": false,
-  "pricing": "Free leaderboards; Pro from $15/week",
+  "pricing": "Free leaderboards; Pro $49/month (7-day free trial without card, or $15 7-day pass)",
   "open_source": false,
   "github": null,
   "backers": null,
   "status": "live",
-  "status_note": "Site and /markets loaded 2026-12-16; public hash ledger mirrored at github.com/provorum/ledger. Vendor submission.",
-  "last_verified": "2026-12-16",
+  "status_note": "Site, /markets, /pricing and a position proof page loaded 2026-12-21. Positions are hash-chained per trader; Bitcoin anchoring on Provorum applies to sports picks, not to trader positions. Vendor submission.",
+  "last_verified": "2026-12-21",
   "sources": [
    "https://provorum.com/markets",
    "https://provorum.com/pricing",
-   "https://github.com/provorum/ledger"
+   "https://provorum.com/proof/position/1000"
   ]
  }
 ]
