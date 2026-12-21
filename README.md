@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 222 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -14,7 +14,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Trading Bots & Chat Trading](#trading-bots--chat-trading) (25)
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
-- [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
+- [Analytics & Whale Tracking](#analytics--whale-tracking) (43)
 - [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
 - [Data & APIs](#data--apis) (58)
@@ -164,6 +164,7 @@ Analytics tools read Polymarket's on-chain data and Kalshi's public feeds to sho
 | [PredictFolio](https://predictfolio.com) | Free Polymarket trader analytics from ClearCode B.V.: search any wallet, compare performance and browse leaderboards built from onchain data. | Polymarket | No | Free | Live · 2026-08-27 |
 | [Predicting Top](https://predicting.top/) | Curated leaderboard of top prediction market traders with live P&L and wallet addresses across Polymarket, Kalshi, Opinion and Myriad. | Polymarket, Kalshi, Opinion, Myriad | No | Free | Live · 2026-08-27 |
 | [Predicts.guru](https://www.predicts.guru/) | Free Polymarket wallet checker showing P&L, win rate, positions and charts for any address or username, with guides and leaderboards. | Polymarket | No | Free | Live · 2026-08-27 |
+| [PredictScope](https://predictscope.app/) | AI briefs explain how markets resolve and weigh evidence on both sides. The dashboard shows large Polymarket trades and wallet positions. | Polymarket, Kalshi | No | Free tier | Live · 2026-12-20 |
 | [Prediedge](https://prediedge.com) | Whale feed and market signal dashboard for Polymarket and Kalshi that flags trades over $1,000 and suspected insider activity. Published by Hubseer. | Polymarket, Kalshi | No | Not published | Live · 2026-08-27 |
 | [PredScan](https://predscan.io) | Polymarket wallet performance tracker with daily P&L, win rate, ROI and leaderboards. The site currently returns an empty page. | Polymarket | No | Not published | Unreachable · 2026-08-27 |
 | [Pricediction](https://web3-pricediction.vercel.app/) | Landing page for an AI trading assistant aimed at Kalshi and Polymarket; currently only a 'get notified' signup with 2025 copyright. | Polymarket, Kalshi | ? | Not published | Unverified · 2026-08-27 |

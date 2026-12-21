@@ -6140,5 +6140,28 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "PredictScope",
+  "url": "https://predictscope.app/",
+  "category": "Analytics & Whale Tracking",
+  "description": "AI briefs explain how markets resolve and weigh evidence on both sides. The dashboard shows large Polymarket trades and wallet positions.",
+  "venues": [
+   "Polymarket",
+   "Kalshi"
+  ],
+  "executes_trades": false,
+  "pricing": "Free tier",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "On Dec 20, 2026 at 21:31 UTC, the public Whale Tape showed a $43.3K trade marked “3 min. ago”. The Flight 16 event page also loaded.",
+  "last_verified": "2026-12-20",
+  "sources": [
+   "https://predictscope.app/",
+   "https://predictscope.app/smart-money",
+   "https://predictscope.app/events/spacex-starship-flight-test-16"
+  ]
  }
 ]
