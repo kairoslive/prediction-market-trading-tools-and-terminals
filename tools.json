@@ -6140,5 +6140,39 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "pdata",
+  "url": "https://pdata.world/data",
+  "category": "Data & APIs",
+  "description": "Free read only odds, volume, history and results from 14 venues through a REST API, a hosted MCP server and bulk files.",
+  "venues": [
+   "Polymarket",
+   "Kalshi",
+   "Manifold",
+   "Myriad",
+   "Limitless",
+   "Predict.fun",
+   "Opinion",
+   "Gemini",
+   "Hyperliquid",
+   "MNX",
+   "Seer",
+   "XO Market",
+   "Polymarket US",
+   "Crypto.com"
+  ],
+  "executes_trades": false,
+  "pricing": "Free",
+  "open_source": false,
+  "github": "https://github.com/noskillcoding/pdata-client",
+  "backers": null,
+  "status": "live",
+  "status_note": "API status endpoint returned current venue checks on 2026-12-22.",
+  "last_verified": "2026-12-22",
+  "sources": [
+   "https://pdata.world/data",
+   "https://api.pdata.world/api/v1/status"
+  ]
  }
 ]
