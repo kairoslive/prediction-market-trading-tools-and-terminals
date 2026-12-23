@@ -6140,5 +6140,28 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "Prediction Terminal",
+  "url": "https://predictionterminal.xyz",
+  "category": "Analytics & Whale Tracking",
+  "description": "Check expertise with Smart Scores, spot signals with Smart Tags, follow smart money, compare odds, track traders, set alerts and analyze positions on Polymarket, Kalshi, Hyperliquid and others.",
+  "venues": [
+   "Polymarket",
+   "Kalshi",
+   "Polymarket US",
+   "Hyperliquid"
+  ],
+  "executes_trades": false,
+  "pricing": "Free. Paid Pro planned, price not published",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site loads and lists 394,953 markets on 2026-12-23.",
+  "last_verified": "2026-12-23",
+  "sources": [
+   "https://predictionterminal.xyz"
+  ]
  }
 ]
