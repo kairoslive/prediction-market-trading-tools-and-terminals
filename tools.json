@@ -6140,5 +6140,27 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "Polyman",
+  "url": "https://www.polyman.fun",
+  "category": "Copy Trading & Portfolio",
+  "description": "Scores Polymarket traders from 0 to 100 and copies the ones you choose, with a limit for each. Web and Telegram.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": true,
+  "pricing": "No subscription, 1% of each trade",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site loaded 2026-12-27; terms page last updated 2026-12-25 lists the 1% fee.",
+  "last_verified": "2026-12-27",
+  "sources": [
+   "https://www.polyman.fun",
+   "https://www.polyman.fun/terms",
+   "https://www.polyman.fun/developers"
+  ]
  }
 ]
