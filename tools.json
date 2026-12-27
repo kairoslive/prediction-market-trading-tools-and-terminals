@@ -6140,5 +6140,27 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "PolyQuant",
+  "url": "https://polyquant.vip",
+  "category": "Copy Trading & Portfolio",
+  "description": "Non-custodial Polymarket copy trading on Polygon, live and open to everyone. Test copies on paper, then go live with per-trade and daily limits.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": true,
+  "pricing": "See https://polyquant.vip/terms",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Checked 2026-12-27: homepage loads and says 'Now open. Every copy starts on paper...' Terms dated 2026-12-27 say anyone can sign in with a wallet and authorize a session key to place live copied trades within their limits. A public launch post was published on 2026-12-27.",
+  "last_verified": "2026-12-27",
+  "sources": [
+   "https://polyquant.vip",
+   "https://polyquant.vip/start",
+   "https://polyquant.vip/terms"
+  ]
  }
 ]
