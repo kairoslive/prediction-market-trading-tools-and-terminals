@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 222 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -16,7 +16,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
 - [Alerts](#alerts) (12)
-- [AI Agents & Research](#ai-agents--research) (49)
+- [AI Agents & Research](#ai-agents--research) (50)
 - [Data & APIs](#data--apis) (58)
 - [Dashboards](#dashboards) (12)
 - [Infrastructure & DeFi](#infrastructure--defi) (23)
@@ -222,6 +222,7 @@ AI agents research markets, estimate probabilities and in some cases place trade
 | [Polybro](https://www.polybro.app/) | Agent that takes a Polymarket URL, runs multi-cycle research over papers, news and market data, and returns a probability, confidence and cited evidence. Offers position mirroring. | Polymarket | ? | Not published | Unverified · 2026-08-27 |
 | [PolyClaw](https://github.com/chainstacklabs/polyclaw) | Apache-licensed OpenClaw skill from Chainstack Labs that browses Polymarket, places CLOB and split trades on Polygon with your key, tracks positions and uses an LLM to find hedges. | Polymarket | Yes | Free (self-hosted; gas and LLM costs) | Live · 2026-08-27 |
 | [Polyfactual](https://www.polyfactual.com/) | Research and live news feed for prediction market events, plus a credit-billed FactsAI API used by partner bots. Sister product Facts.trade is a separate trading terminal. | Polymarket | No | Not published (credit-based API) | Live · 2026-08-27 |
+| [PolyGap by 999 Solutions](https://polygap.999solutions.fr/) | Desktop app that compares Polymarket odds with probability estimates made by two AI analysts, the second without seeing the odds. Reports include dated sources, objections and limits. It places no bets. | Polymarket | No | Paid, €400 one time | Live · 2026-12-27 |
 | [Polymarket Agent MCP (demwick)](https://www.npmjs.com/package/polymarket-agent-mcp) ([source](https://github.com/demwick/polymarket-agent-mcp)) | npm MCP server with 48 Polymarket tools for direct trading, discovery, smart-money tracking, copy trading, backtesting, risk management and portfolio optimization. | Polymarket | Yes | Free | Live · 2026-08-27 |
 | [Polymarket AI Trading Skills](https://github.com/mjunaidca/polymarket-skills) | Six composable agent skills for Polymarket: scanner, analyzer, monitor, paper trader, strategy advisor and an opt-in live executor. Works with Claude Code, OpenClaw, Codex and Cursor. | Polymarket | Yes | Free | Live · 2026-08-27 |
 | [Polymarket MCP Server (caiovicentino)](https://github.com/caiovicentino/polymarket-mcp-server) | Python MCP server giving Claude 45 Polymarket tools for market discovery, analysis, order placement, portfolio tracking and WebSocket monitoring, with order safety guards. | Polymarket | Yes | Free | Live · 2026-08-27 |

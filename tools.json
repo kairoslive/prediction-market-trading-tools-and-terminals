@@ -6140,5 +6140,26 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "PolyGap by 999 Solutions",
+  "url": "https://polygap.999solutions.fr/",
+  "category": "AI Agents & Research",
+  "description": "Desktop app that compares Polymarket odds with probability estimates made by two AI analysts, the second without seeing the odds. Reports include dated sources, objections and limits. It places no bets.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "Paid, €400 one time",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site loaded 2026-12-27 and describes the desktop app, a worked example from the 21 December 2026 analysis, and the one-time price of €400.",
+  "last_verified": "2026-12-27",
+  "sources": [
+   "https://polygap.999solutions.fr/",
+   "https://polygap.999solutions.fr/llms.txt"
+  ]
  }
 ]
