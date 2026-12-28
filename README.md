@@ -1,10 +1,10 @@
 # Best Tools to Trade Prediction Markets (2026): Verified Directory
 
-Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
+Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 59 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 222 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -17,7 +17,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
 - [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
-- [Data & APIs](#data--apis) (58)
+- [Data & APIs](#data--apis) (59)
 - [Dashboards](#dashboards) (12)
 - [Infrastructure & DeFi](#infrastructure--defi) (23)
 - [Parlays & Leverage](#parlays--leverage) (5)
@@ -301,6 +301,7 @@ The best prediction market APIs in 2026 fall into two groups: official venue API
 | [predmarket](https://github.com/ashercn97/predmarket) | Async Python library unifying Kalshi and Polymarket public REST data under one interface, with Polymarket WebSocket support and Kalshi WebSocket in development. | Kalshi, Polymarket | No | Free | Unverified · 2026-08-27 |
 | [Probalytics](https://probalytics.io) ([source](https://github.com/Probalytics/probalytics-python)) | Historical trades, markets and 1ms orderbook snapshots for Polymarket and Kalshi via REST, ClickHouse SQL, Python SDK and Parquet exports. | Polymarket, Kalshi | No | Starter $39/mo + Pro $129/mo + $249/mo tier, 3 day trial | Live · 2026-08-27 |
 | [pykalshi](https://github.com/arshka/pykalshi) | Unofficial MIT Python client for the Kalshi API with websocket streaming, retries, pandas output, local orderbook handling and order placement, amend and cancel methods. | Kalshi | Yes | Free (MIT) | Live · 2026-08-27 |
+| [ROWNDTECH](https://rowndtech.com) | Live airport temperature for weather markets, updated every minute, with the day's high and low, a two-hour forecast, a web dashboard and a REST and WebSocket API. | Polymarket, Kalshi | No | From $29/mo; 3-day free trial | Live · 2026-12-28 |
 | [rs-clob-client-v2](https://github.com/Polymarket/rs-clob-client-v2) | Rust crate polymarket_client_sdk_v2 for Polymarket CLOB trading with typed builders, WebSocket streams, batch orders and optional Data, Gamma, Bridge and CTF clients. | Polymarket | Yes | Free | Live · 2026-08-27 |
 | [sports-skills](https://sports-skills.sh) ([source](https://github.com/machina-sports/sports-skills)) | Open-source SKILL.md agent skills for live sports data with Kalshi and Polymarket market feeds, a cross-venue odds dashboard and an opt-in Polymarket trading skill. No API keys. | Kalshi, Polymarket, sportsbooks | Yes | Free; Machina Pro for licensed data | Live · 2026-08-27 |
 
