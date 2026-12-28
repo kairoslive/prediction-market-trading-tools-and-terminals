@@ -6140,5 +6140,27 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "ROWNDTECH",
+  "url": "https://rowndtech.com",
+  "category": "Data & APIs",
+  "description": "Live airport temperature for weather markets, updated every minute, with the day's high and low, a two-hour forecast, a web dashboard and a REST and WebSocket API.",
+  "venues": [
+   "Polymarket",
+   "Kalshi"
+  ],
+  "executes_trades": false,
+  "pricing": "From $29/mo; 3-day free trial",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Homepage with live readings and pricing loaded 2026-12-28; weather station guide dated 2026-12-28.",
+  "last_verified": "2026-12-28",
+  "sources": [
+   "https://rowndtech.com",
+   "https://rowndtech.com/guides/polymarket-kalshi-weather-stations/"
+  ]
  }
 ]
