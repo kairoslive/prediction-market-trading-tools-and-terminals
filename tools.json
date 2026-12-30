@@ -6145,7 +6145,7 @@
   "name": "pdata",
   "url": "https://pdata.world/data",
   "category": "Data & APIs",
-  "description": "Free read only odds, volume, history and results from 14 venues through a REST API, a hosted MCP server and bulk files.",
+  "description": "Free read only odds, volume and results from 14 venues, and single trades of Kalshi since 2021 and Polymarket since 2022, through a REST API, a hosted MCP server and Parquet files.",
   "venues": [
    "Polymarket",
    "Kalshi",
