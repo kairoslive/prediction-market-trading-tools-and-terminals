@@ -1,10 +1,10 @@
 # Best Tools to Trade Prediction Markets (2026): Verified Directory
 
-Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
+Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 59 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 222 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -17,7 +17,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
 - [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
-- [Data & APIs](#data--apis) (58)
+- [Data & APIs](#data--apis) (59)
 - [Dashboards](#dashboards) (12)
 - [Infrastructure & DeFi](#infrastructure--defi) (23)
 - [Parlays & Leverage](#parlays--leverage) (5)
@@ -255,6 +255,7 @@ The best prediction market APIs in 2026 fall into two groups: official venue API
 | [CCXT prediction market exchanges](https://github.com/ccxt/ccxt) | CCXT's prediction module adds Polymarket, Kalshi, Limitless, Myriad, Opinion and Hyperliquid classes with fetchMarkets, fetchOrderBook, createOrder and positions across its language ports. | Polymarket, Kalshi, Limitless, Myriad, Opinion, Hyperliquid | Yes | Free (MIT) | Live · 2026-08-27 |
 | [ClickHouse](https://crypto.clickhouse.com/) ([source](https://github.com/ClickHouse/ClickHouse)) | CryptoHouse is a free SQL query interface over blockchain datasets run by ClickHouse with Goldsky. Prediction market coverage is not stated on the landing page. |  | No | Free | Live · 2026-08-27 |
 | [dr-manhattan](https://github.com/guzus/dr-manhattan) | Python library exposing a CCXT-style interface for Polymarket, Kalshi, Opinion, Limitless and Predict.fun with order management, positions, WebSockets and strategy classes. | Polymarket, Kalshi, Opinion, Limitless, Predict.fun | Yes | Free | Live · 2026-08-27 |
+| [GribStream](https://gribstream.com/demo/weather-prediction-markets) | Compare daily high forecasts at Kalshi and Polymarket stations in nine US cities. Track how many forecasts fall in each temperature range across runs. | Polymarket, Kalshi | No | Free (1,200 credits/day), Pro $9.90/mo | Live · 2026-12-30 |
 | [Hyperliquid HIP-4 Outcome Markets](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-4-outcome-markets) | Hyperliquid docs for HIP-4 fully collateralized binary outcome contracts traded on HyperCore, sharing the spot trading API, WebSocket streams and builder codes. | Hyperliquid | Yes | Free; outcome market fees currently zero during initial testing | Live · 2026-08-27 |
 | [Kalshi MCP Server (cejor6)](https://github.com/cejor6/kalshi-mcp-server) | Self-hosted Python MCP server for Kalshi with RSA-PSS auth, rate limiting, 26 tools, WebSocket support and a two-step prepare and confirm order flow with safety caps. | Kalshi | Yes | Free | Live · 2026-08-27 |
 | [Kalshi official SDKs](https://docs.kalshi.com/sdks/overview) | Official Kalshi packages kalshi_python_sync, kalshi_python_async and kalshi-typescript, generated weekly from the OpenAPI spec with API key and RSA-PSS signing. | Kalshi | Yes | Free | Live · 2026-08-27 |
