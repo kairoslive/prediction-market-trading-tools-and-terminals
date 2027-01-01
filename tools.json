@@ -6140,5 +6140,28 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "TerryCalls",
+  "url": "https://terrycalls.com/bitcoin-up-or-down?utm_source=github&utm_campaign=directory",
+  "category": "Dashboards",
+  "description": "Short Bitcoin Up or Down windows with the price to beat and Terry's Bitcoin calls, Kalshi settlement guides, a free API and a read only MCP server.",
+  "venues": [
+   "Polymarket",
+   "Kalshi"
+  ],
+  "executes_trades": null,
+  "pricing": "Free; Unlimited API $10/mo; Terminal $15/mo",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site loads on 2027-01-01; Kalshi 5 minute Bitcoin guide includes information dated January 1, 2027.",
+  "last_verified": "2027-01-01",
+  "sources": [
+   "https://terrycalls.com/bitcoin-up-or-down?utm_source=github&utm_campaign=directory",
+   "https://terrycalls.com/developers?utm_source=github&utm_campaign=directory",
+   "https://terrycalls.com/guides/kalshi-5-minute-bitcoin?utm_source=github&utm_campaign=directory"
+  ]
  }
 ]

@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**290 tools. 221 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
+**291 tools. 222 live or in beta. 9 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -18,7 +18,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
 - [Data & APIs](#data--apis) (58)
-- [Dashboards](#dashboards) (12)
+- [Dashboards](#dashboards) (13)
 - [Infrastructure & DeFi](#infrastructure--defi) (23)
 - [Parlays & Leverage](#parlays--leverage) (5)
 - [News & Education](#news--education) (8)
@@ -320,6 +320,7 @@ Dashboards are read-only views of venue volume, open interest and user activity,
 | [Pizzint Watch](https://www.pizzint.watch/) | Dashboard tracking Google Popular Times at Pentagon area pizza shops as an OSINT signal, with a live feed, DEFCON style readiness level and linked Polymarket geopolitics odds. | Polymarket | No | Free (donations) | Live · 2026-08-27 |
 | [PolyWorld](https://polyworld.bet) ([source](https://github.com/AmazingAng/PolyWorld)) | Next.js dashboard plotting 500+ Polymarket markets on an interactive world map with panels for order book, whale trades, leaderboard, news, sentiment and Claude-generated summaries. Watchlist and browser alerts. | Polymarket | No | Free | Unreachable · 2026-08-27 |
 | [sealaunch](https://dune.com/sealaunch/polymarket-trending-topics) | Dune dashboard by sealaunch ranking Polymarket markets by 24 hour volume, with price, volume and open interest split by topic to show shifts in attention and conviction. | Polymarket | No | Free | Live · 2026-08-27 |
+| [TerryCalls](https://terrycalls.com/bitcoin-up-or-down?utm_source=github&utm_campaign=directory) | Short Bitcoin Up or Down windows with the price to beat and Terry's Bitcoin calls, Kalshi settlement guides, a free API and a read only MCP server. | Polymarket, Kalshi | ? | Free; Unlimited API $10/mo; Terminal $15/mo | Live · 2027-01-01 |
 | [Token Terminal](https://tokenterminal.com) | Onchain financial metrics for blockchains and apps in traditional finance formats. Hosts a Polymarket dashboard among its studio dashboards; core data is free. | Polymarket | No | Free + Pro $350/mo | Live · 2026-08-27 |
 
 ## Infrastructure & DeFi
